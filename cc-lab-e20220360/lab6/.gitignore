@@ -1,0 +1,11 @@
+*.pem
+*.pdf
+.env
+.venv/
+node_modules/
+credentials
+GEMINI.md
+CLAUDE.md
+lab6-instruction.md
+figures/
+Mentor_from_Grab.txt
