@@ -10,31 +10,31 @@
 
 ## 1. DynamoDB table
 
-![Fruits table](images/01-dynamodb-table.png)
+![](images/01-dynamodb-table.png)
 
 ## 2. Table items
 
-![Items in the Fruits table](images/02-dynamodb-items.png)
+![](images/02-dynamodb-items.png)
 
 ## 3. REST API resources
 
-![API resources and methods](images/03-api-resources.png)
+![](images/03-api-resources.png)
 
 ## 4. GET mapping template
 
-![GET mapping template](images/04-get-mapping-template.png)
+![](images/04-get-mapping-template.png)
 
 ## 5. POST /fruit
 
-![POST request](images/05-post-request.png)
+![](images/05-post-request.png)
 
 ## 6. GET /fruit/{name}
 
-![GET request](images/06-get-request.png)
+![](images/06-get-request.png)
 
 ## 7. Stage and Invoke URL
 
-![Stage v1](images/07-stage.png)
+![](images/07-stage.png)
 
 ## Scripts
 
